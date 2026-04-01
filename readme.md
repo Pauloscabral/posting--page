@@ -6,6 +6,4 @@ Funcionalidades
 
 A postagem deve ter Título e mensagem, podendo incluir emojis e logo depois apresentará uma resposta.
 
-Possui um Banner dentro de um main Existe uma navegação no nav Navegação entre as seções ao topo.
-
 Sinta-se à vontade para abrir uma Issue ou Pull Request!
